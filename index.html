@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            color: white;
+        }
+
+        .main>div {
+            width: 25rem;
+            height: 25rem;
+            background-image: url('back.png');
+            background-position: center center;
+            background-repeat: no-repeat;
+            background-size: contain;
+            overflow: hidden;
+            align-content: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+            border-radius: 5%;
+            margin-top: 5rem;
+        }
+
+        .main>div>div {
+            display: flex;
+            align-items: center;
+            margin: 0 5rem;
+        }
+
+        .main>div>div:nth-of-type(1) {
+            margin-top: 4rem;
+        }
+
+        h2 {
+            height: 2rem;
+            width: 8rem;
+        }
+
+        h3 {
+            height: 2rem;
+            width: auto;
+            font-weight: 900;
+        }
+
+        button {
+            height: 2rem;
+            width: 10rem;
+            background: rgb(160, 156, 156);
+            border: none;
+            border-radius: 5px;
+            color: lime;
+        }
+
+        body {
+            background-image: url('back.jpg');
+            background-size: 100vw 100vh;
+            background-repeat: no-repeat;
+            background-position: center center;
+            width: 100vw;
+            height: 100vh;
+            overflow: hidden;
+        }
+        html{
+           overflow: hidden; 
+        }
+    </style>
+</head>
+
+<body>
+
+    <script>
+        let un = "nikhil";
+        let pass = "nik";
+        let n = prompt("Enter your Username :- ");
+        let p = prompt("Enter your Password :- ");
+        if (n == un && p == pass) {
+            document.write('<div class="main">');
+            document.write("<div>");
+            document.write("<div><h2>Username</h2>");
+            document.write(`<button>${n}</button></div>`);
+            document.write("<div><h2>Password</h2>");
+            document.write(`<button>${p}</button></div>`);
+            document.write("<div><h3 style='color:lime;margin:0 0 0 2rem'>Login Successfully</h3>");
+            document.write("</div></div>")
+        }
+        else if (n != un && p == pass) {
+            document.write('<div class="main">');
+            document.write("<div>");
+            document.write("<div><h2>Username</h2>");
+            document.write(`<button style="color:red">${n}</button></div>`);
+            document.write("<div><h2>Password</h2>");
+            document.write(`<button>${p}</button></div>`);
+            document.write("<div><h3 style='color:red;margin:0 0 0 2rem'>Invalid Username</h3>");
+            document.write("</div></div>")
+        }
+        else if (n == un && p != pass) {
+            document.write('<div class="main">');
+            document.write("<div>");
+            document.write("<div><h2>Username</h2>");
+            document.write(`<button>${n}</button></div>`);
+            document.write("<div><h2>Password</h2>");
+            document.write(`<button style="color:red">${p}</button></div>`);
+            document.write("<div><h3 style='color:red;margin:0 0 0 2rem'>Invalid Password</h3>");
+            document.write("</div></div>")
+        }
+        else {
+            document.write('<div class="main">');
+            document.write("<div>");
+            document.write("<div><h2>Username</h2>");
+            document.write(`<button style="color:red">${n}</button></div>`);
+            document.write("<div><h2>Password</h2>");
+            document.write(`<button style="color:red">${p}</button></div>`);
+            document.write("<div><h3 style='color:red;margin:0 0 0 1rem'>Invalid Username & Pass</h3>");
+            document.write("</div></div>")
+        }
+
+
+    </script>
+</body>
+
+</html>
